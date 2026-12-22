@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique Bungalow-Fatma Linden</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="vendor/flatpickr.min.css">
+</head>
+<body>
+  <header id="start">
+    <nav class="nav">
+      <a href="index.html">
+        <img src="image/AyuLogo1.png" alt="LogoAyu" class="logo">
+      </a>
+      <input type="checkbox" id="mobile-menu" class="mobile-menu-checkbox">
+      <label for="mobile-menu" class="mobile-menu-button">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="#">Start</a></li>
+        <li><a href="#unterkuenfte">Unterkünfte</a></li>
+        <li><a href="#kundenstimmen-section">Bewertungen</a></li>
+        <li><a href="#editor">Kontakt</a></li>
+      </ul>
+    </nav>
+    
+    <div class="container">
+      <h1>Wach auf mit den Wellen,<br> schlaf unter den Sternen</h1>
+      <h2>Meer am Morgen, Sterne in der Nacht –<br> erleben Sie Thailand von seiner schönsten Seite.</h2>
+      <p>Ob romantischer Kurztrip oder abenteuerlicher Familienurlaub – unsere handverlesenen<br> Unterkünfte bringen Sie ganz nah an Natur, Meer und Entspannung.</p>
+    </div>
+    <section class="reservierung-section">
+    <div class="reservierung-container">
+      <h2>Jetzt reservieren – <span>Thailands führende Reiseplattform</span></h2>
+      <div class="filter-container">
+       <!-- Input -->
+        <div class="filter-group stichwort-group">
+          <label class="filter-label">Wohin reisen Sie?</label>
+          <input type="text" placeholder="Reiseziel eingeben" id="destination-suggestions">
+        </div>
+        
+          <!-- Check-in -->
+        <div class="filter-group date-group">
+          <label class="filter-label">Reisedaten</label>
+            <div class="date-inputs">
+            <input type="date"  id="checkin-input" class="date-input">
+            <input type="date" id="checkout-input" class="date-input">
+            
+           </div>
+        </div>
+        
+        <div class="filter-group guest-group">
+          <label class="filter-label">Gäste</label>
+          <div class="guest-selector">
+            <select class="guest-select">
+          <option value="1">1 Gast</option>
+          <option value="2" selected>2 Gäste</option>
+          <option value="3">3 Gäste</option>
+          <option value="4">4 Gäste</option>
+        </select>
+          </div>
+        </div>
+         <!-- Room Type -->
+        <div class="filter-group typ-group">
+          <label class="filter-label">Unterkunftstyp</label>
+            <select id="room-type">
+              <option value="all">Alle Kategorien</option>
+              <option value="bungalow">Bungalows</option>
+              <option value="zelt">Zelt</option>
+              <option value="villa">Villen</option>
+            </select>
+        </div>
+         
+         
+        <div class="button-container">
+          <form id="search-form">
+            <button type="button" class="search-btn" id="search-button">Suchen</button>
+          </form>
+        </div>
+      </div>
+      <p class="info-text">Über 150+ Bungalows, Zelte und Villen in ganz Thailand – persönlich ausgewählt.</p>
+    </div>
+    
+  </section>
+  </header>
+  <main>
+  
+  
+  <section id="unterkuenfte">
+    <div class="grid1200">
+    <h2>Unsere Unterkünfte</h2>
+    <h4>Erwachen Sie zu Meeresrauschen, schlafen Sie unter Sternen.</h4>
+    <div class="grid">
+        
+        <div class="card-container">
+          <article class="accommodation-card bungalow">
+            <!-- Slider section -->
+            <div class="slider">
+            <!-- Radio Buttons -->
+              <input type="radio" name="slider-s" id="s1" checked>
+              <input type="radio" name="slider-s" id="s2">
+              <input type="radio" name="slider-s" id="s3">
+              <input type="radio" name="slider-s" id="s4">
+              <!-- Slides mit Bildern -->
+              <div class="slides">
+                <div class="slide"><img src="image/naturblickB.webp" alt="Bild 1"></div>
+                <div class="slide"><img src="image/naturblickSchlafZimmer.webp" alt="Bild 2"></div>
+              <div class="slide"><img src="image/naturblickWohnZimmer.webp" alt="Bild 3">
+                </div>
+                <div class="slide"><img src="image/naturblickBathZimmer.webp" alt="Bild 4"></div>
+              </div>
+              <!-- Bulletpoints -->
+              <div class="navigation">
+                <label for="s1" class="bar"></label>
+                <label for="s2" class="bar"></label>
+                <label for="s3" class="bar"></label>
+                <label for="s4" class="bar"></label>
+              </div>
+            </div>
+            <div class="container-werbe">
+              <h3>Naturblick-Bungalow <span>4.5/5</span></h3>
+                <div class="icon-row">
+                  <ul class="icon-list">
+                    <li class="icon-item">           
+                      <div class="icon-box">
+                        <img src="icons/m2.svg" alt="Quadratmeter" class="icon-img">
+                         <span class="icon-text">35 m²</span>
+                      </div>
+                    </li>
+                    <li class="icon-item">
+                      <div class="icon-box">
+                        <img src="icons/gaste.svg" alt="Gäste" class="icon-img">
+                        <span class="icon-text">2 Gäste</span>
+                      </div>
+                    </li>
+                    <li class="icon-item">
+                      <div class="icon-box">
+                        <img src="icons/person.svg" alt="Personal" class="icon-img">
+                        <span class="icon-text">1 Personal vor Ort</span>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <p>Ideal für Paare, die sich nach Ruhe sehnen. Das offene Design sorgt für maximale Verbindung zur Natur und frische Brise rund um die Uhr.</p>
+                  
+                <ul class="price-list">
+                  <li class="price-item">
+                    <span class="price-amount">€70/Nacht</span>
+                    <a href="#" class="btn">Jetzt buchen</a>
+                  </li>
+                </ul>
+            </div>
+          </article>
+        </div>
+      
+      <div class="card-container">
+          <article class="accommodation-card bungalow">
+           <!-- Slider section -->
+            <div class="slider">
+            <!-- Radio Buttons -->
+              <input type="radio" name="slider-f" id="f1" checked>
+              <input type="radio" name="slider-f" id="f2">
+              <input type="radio" name="slider-f" id="f3">
+              
+              <!-- Slides mit Bildern -->
+              <div class="slides">
+              <div class="slide"><img src="image/MeerBlickB.webp" alt="Bild 1"></div>
+              <div class="slide"><img src="image/MeerBlickLounge.webp" alt="Bild 2"></div>
+              <div class="slide"><img src="image/MeerBlickBahd.webp" alt="Bild 3"></div>
+              </div>
+              <!-- Bulletpoints -->
+              <div class="navigation">
+                <label for="f1" class="bar"></label>
+                <label for="f2" class="bar"></label>
+                <label for="f3" class="bar"></label>
+                
+              </div>
+            </div>
+            
+              <div class="container-werbe">
+                <h3>Meerblick-Bungalow <span>4.8/5</span></h3>
+                <div class="icon-row">
+                  <ul class="icon-list">
+                    <li class="icon-item">
+                      <div class="icon-box">
+                        <img src="icons/m2.svg" alt="Quadratmeter" class="icon-img">
+                        <span class="icon-text">65 m²</span>
+                      </div>
+                    </li>
+                    <li class="icon-item">
+                      <div class="icon-box">
+                        <img src="icons/gaste.svg" alt="Gäste" class="icon-img">
+                        <span class="icon-text">4 Gäste</span>
+                      </div>
+                    </li>
+                    <li class="icon-item">
+                      <div class="icon-box">
+                        <img src="icons/person.svg" alt="Personal" class="icon-img">
+                        <span class="icon-text">1 Personal vor Ort</span>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <p>Genießen Sie atemberaubende Sonnenuntergänge direkt von Ihrer Terrasse. Perfekt für entspannte Abende mit dem Klang der Wellen.</p>
+                <ul class="price-list">
+                  <li class="price-item">
+                    <span class="price-amount">€100/Nacht</span>
+                    <a href="#" class="btn">Jetzt buchen</a>
+                  </li>
+                </ul>
+            </div>
+        </article>
+      </div>
+      <div class="card-container">
+        <article class="accommodation-card villa">
+         <!-- Slider section -->
+            <div class="slider">
+            <!-- Radio Buttons -->
+              <input type="radio" name="slider-i" id="i1" checked>
+              <input type="radio" name="slider-i" id="i2">
+              <input type="radio" name="slider-i" id="i3">
+              <input type="radio" name="slider-i" id="i4">
+              
+              <!-- Slides mit Bildern -->
+              <div class="slides">
+              <div class="slide"><img src="image/Villa.webp" alt="Bild 1"></div>
+              <div class="slide"><img src="image/VillaLaunge.webp" alt="Bild 2"></div>
+              <div class="slide"><img src="image/VillaLaunge2.webp" alt="Bild 3"></div>
+              <div class="slide"><img src="image/VillaBATHROOM.webp" alt="Bild 3"></div>
+              </div>
+              <!-- Bulletpoints -->
+              <div class="navigation">
+                <label for="i1" class="bar"></label>
+                <label for="i2" class="bar"></label>
+                <label for="i3" class="bar"></label>
+                <label for="i4" class="bar"></label>
+                
+              </div>
+            </div>
+          
+          <div class="container-werbe">
+            <h3>Luxusvilla mit Seeblick <span>4.5/5</span></h3>
+            <div class="icon-row">
+              <ul class="icon-list">
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/m2.svg" alt="Quadratmeter" class="icon-img">
+                    <span class="icon-text">125 m²</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/gaste.svg" alt="Gäste" class="icon-img">
+                    <span class="icon-text">6 Gäste</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/person.svg" alt="Personal" class="icon-img">
+                    <span class="icon-text">1 Personal vor Ort</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <p>Eine luxuriöse Oase im traditionellen Design – mit tropischem Garten, privater Veranda und viel Liebe zum Detail eingerichtet.</p>
+            <ul class="price-list">
+              <li class="price-item">
+                <span class="price-amount">€120/Nacht</span>
+                <a href="#" class="btn">Jetzt buchen</a>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="card-container">
+        <article class="accommodation-card zelt">
+         <!-- Slider section -->
+            <div class="slider">
+            <!-- Radio Buttons -->
+              <input type="radio" name="slider-l" id="l1" checked>
+              <input type="radio" name="slider-l" id="l2">
+              <input type="radio" name="slider-l" id="l3">
+              <input type="radio" name="slider-l" id="l4">
+              
+              <!-- Slides mit Bildern -->
+              <div class="slides">
+              <div class="slide"><img src="image/Zelt1.webp" alt="Bild 1"></div>
+              <div class="slide"><img src="image/Zelt1kop.webp" alt="Bild 2"></div>
+              <div class="slide"><img src="image/Zelt1Bade1.webp" alt="Bild 3"></div>
+              <div class="slide"><img src="image/Zelt1Bade2.webp" alt="Bild 3"></div>
+              </div>
+              <!-- Bulletpoints -->
+              <div class="navigation">
+                <label for="l1" class="bar"></label>
+                <label for="l2" class="bar"></label>
+                <label for="l3" class="bar"></label>
+                <label for="l4" class="bar"></label>
+                
+              </div>
+            </div>
+          
+          <div class="container-werbe">
+            <h3> Zelt mit Meerblick-1 <span>4.9/5</span></h3>
+            <div class="icon-row">
+              <ul class="icon-list">
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/m2.svg" alt="Quadratmeter" class="icon-img">
+                    <span class="icon-text">25 m²</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/gaste.svg" alt="Gäste" class="icon-img">
+                    <span class="icon-text">2 Gäste</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/person.svg" alt="Personal" class="icon-img">
+                    <span class="icon-text">0 Personal vor Ort</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <p>Das Rauschen der Wellen direkt vor Ihrer Tür – schlafen Sie unter den Sternen, ohne auf Komfort zu verzichten.</p>
+            <ul class="price-list">
+              <li class="price-item">
+                <span class="price-amount">€80/Nacht</span>
+                <a href="#" class="btn">Jetzt buchen</a>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="card-container">
+        <article class="accommodation-card zelt">
+         <!-- Slider section -->
+            <div class="slider">
+            <!-- Radio Buttons -->
+              <input type="radio" name="slider-a" id="a1" checked>
+              <input type="radio" name="slider-a" id="a2">
+              <input type="radio" name="slider-a" id="a3">
+              <input type="radio" name="slider-a" id="a4">
+              
+              <!-- Slides mit Bildern -->
+              <div class="slides">
+              <div class="slide"><img src="image/Zelt2.webp" alt="Bild 1"></div>
+              <div class="slide"><img src="image/Zelt2Meer.webp" alt="Bild 2"></div>
+              <div class="slide"><img src="image/Zelt1Bade1.webp" alt="Bild 3"></div>
+              <div class="slide"><img src="image/Zelt1Bade2.webp" alt="Bild 3"></div>
+              </div>
+              <!-- Bulletpoints -->
+              <div class="navigation">
+                <label for="a1" class="bar"></label>
+                <label for="a2" class="bar"></label>
+                <label for="a3" class="bar"></label>
+                <label for="a4" class="bar"></label>
+                
+              </div>
+            </div>
+          
+          <div class="container-werbe">
+            <h3>Zelt mit Meerblick-2 <span>4.5/5</span></h3>
+            <div class="icon-row">
+              <ul class="icon-list">
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/m2.svg" alt="Quadratmeter" class="icon-img">
+                    <span class="icon-text">25 m²</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/gaste.svg" alt="Gäste" class="icon-img">
+                    <span class="icon-text">2 Gäste</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/person.svg" alt="Personal" class="icon-img">
+                    <span class="icon-text">0 Personal vor Ort</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <p>Eine einzigartige Mischung aus Abenteuer und Romantik. Genießen Sie Ruhe, Privatsphäre und spektakuläre Ausblicke.</p>
+            <ul class="price-list">
+              <li class="price-item">
+                <span class="price-amount">€70/Nacht</span>
+                <a href="#" class="btn">Jetzt buchen</a>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="card-container">
+        <article class="accommodation-card zelt">
+         <!-- Slider section -->
+            <div class="slider">
+            <!-- Radio Buttons -->
+              <input type="radio" name="slider-y" id="y1" checked>
+              <input type="radio" name="slider-y" id="y2">
+              <input type="radio" name="slider-y" id="y3">
+              
+              
+              <!-- Slides mit Bildern -->
+              <div class="slides">
+              <div class="slide"><img src="image/Zelt3.webp" alt="Bild 1"></div>
+              <div class="slide"><img src="image/Zelt3Berg.webp" alt="Bild 2"></div>
+              <div class="slide"><img src="image/Zelt3Berg2.webp" alt="Bild 3"></div>
+              
+              </div>
+              <!-- Bulletpoints -->
+              <div class="navigation">
+                <label for="y1" class="bar"></label>
+                <label for="y2" class="bar"></label>
+                <label for="y3" class="bar"></label>
+                
+                
+              </div>
+            </div>
+          
+          <div class="container-werbe">
+            <h3>Zelt mit Bergblick <span>4.7/5</span></h3>
+            <div class="icon-row">
+              <ul class="icon-list">
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/m2.svg" alt="Quadratmeter" class="icon-img">
+                    <span class="icon-text">25 m²</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/gaste.svg" alt="Gäste" class="icon-img">
+                    <span class="icon-text">2 Gäste</span>
+                  </div>
+                </li>
+                <li class="icon-item">
+                  <div class="icon-box">
+                    <img src="icons/person.svg" alt="Personal" class="icon-img">
+                    <span class="icon-text">0 Personal vor Ort</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <p>Ideal für Naturliebhaber – mit Blick auf die grünen Hügel und Sonnenaufgänge wie gemalt. Einfach magisch.</p>
+            <ul class="price-list">
+              <li class="price-item">
+                <span class="price-amount">€50/Nacht</span>
+                <a href="#" class="btn">Jetzt buchen</a>
+              </li>
+            </ul>
+            
+          </div>
+        </article>
+      </div>
+    </div>
+    </div>
+</section>
+    <section id="kundenstimmen-section">
+      <div class="grid1200">
+        <h2>Kundenstimmen –<span> Unser Boutique-Bungalow-Erlebnis</span></h2>
+        <div class="benutzerkommentare">
+          <div class="benutzer-card">
+            <img src="image/avatars1.jpg" alt="avatars1">
+            <h4>Jamie Smith, Tech Chief</h4>
+            <p>Ein Paradies auf Erden. Die Buchung war unkompliziert, die Unterkunft traumhaft. Ich komme definitiv wieder.</p>
+          </div>
+          <div class="benutzer-card">
+            <img src="image/avatars2.png" alt="avatars1">
+            <h4>Alexa Jones, Venture Originator</h4>
+            <p>Ich habe selten so gut geschlafen. Die Kombination aus Natur, Design und Stille ist einzigartig.</p>
+          </div>
+          <div class="benutzer-card">
+            <img src="image/avatars3.png" alt="avatars1">
+            <h4>Leon H., Backpacker</h4>
+            <p>Das Zelt mit Meerblick war mein Highlight der Reise. Authentisch, sauber und mit top Service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="editor">
+      <div class="editor-grid">
+        <div class="editor-image">
+          <img src="image/EDITOR.png" alt="editor">
+        </div>
+        <div class="editor-right">
+          <h3>Kanya Rattanachai</h3>
+          <h4>Ihre persönliche Thailand-Expertin</h4>
+          <p>Mit über 10 Jahren Erfahrung in der Reisebranche kennt Kanya nicht nur die schönsten Strände, sondern auch die versteckten Juwelen Thailands. Ob romantisches Hideaway oder familienfreundlicher Abenteuerurlaub – Kanya berät Sie persönlich und findet genau das Richtige für Ihre Wünsche.</p>
+          <div class="form-wrapper">
+            <form class="contact-form" action="mailto:f.linden@mail.de" method="post" enctype="text/plain">
+              <label for="name">Ihr Name:</label>
+              <input type="text" id="name" name="name" required>
+              <label for="email">Ihre E-Mail:</label>
+              <input type="email" id="email" name="email" required>
+              <label for="message">Ihre Nachricht:</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <button type="submit">Nachricht senden</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+    <img src="image/AyuLogo2.png" alt="Logo2">
+    <p>AyuBungalows bringt Sie zu den schönsten Unterkünften Thailands – direkt am Strand. Inmitten der Natur oder mit Aussicht auf grüne Berge.</p>
+    <button class="chat-button">Live-Chat starten</button>
+    <p class="copyright">Copyright © 2025 AyuBungalows</p>
+  </div>
+  <div class="footer-links">
+    <div class="links-column">
+      <h3>Unternehmen</h3>
+      <ul>
+        <li><a href="#start">Start</a></li>
+        <li><a href="#unterkuenfte">Unterkünfte</a></li>
+        <li><a href="#kundenstimmen-section">Bewertungen</a></li>
+        <li><a href="#editor">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="links-column">
+      <h3>Ressourcen</h3>
+      <ul>
+        <li><a href="#">Reiseziele</a></li>
+        <li><a href="#">Bungalowvermietung</a></li>
+        <li><a href="#">Dokumentation</a></li>
+        <li><a href="#">Blog & Neuigkeiten</a></li>
+      </ul>
+    </div>
+      
+    <div class="links-column">
+      <h3>Helfen</h3>
+      <ul>
+        <li><a href="#">Kundensupport</a></li>
+        <li><a href="#">Geschäftsbedingungen</a></li>
+        <li><a href="#">Datenschutzrichtlinie</a></li>
+      </ul>
+    </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>Design By FatmaLinden</p>
+  </div>
+    
+</footer>
+<script src="vendor/flatpickr.min.js"></script>
+<script src="vendor/flatpickr-de.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
